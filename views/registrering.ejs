@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <main>
+    <%#Henter inn header og footer via partials, her lages det bokser som kan skrive inn i som kan sende informasjonen ved bruk av dataen som er definert etter name. %>
+    <%- include('partials/header') %>
+    <div class="registerSection">
+      <form class="registerPage" method="post">
+      <h2>Register Deg</h2>
+      <label for="name">Fornavn</label>
+      <input type="text" name="fornavn" required/>
+      <br />
+      <%# satt uten "required" på etternavn, for det er ikke nødvendig for klient å bruke %>
+      <label for="name">Etternavn</label>
+      <input type="text" name="etternavn"/>
+      <br />
+      <label for="name">Brukernavn</label>
+      <input type="text" name="brukernavn" required/>
+      <br />
+      <label for="name">Email</label>
+      <input type="text" name="email" required/>
+      <br />
+      <%# Gjemmer passordet og sitter parameter på hvor kort og langt det kan være %>
+      <label for="name">Passsword</label>
+      <input type="password" name="passord" minlength="8" maxlength="24" required/>
+      <br />
+      <button class="registerButtonStyle" type="submit" value="Sign in">Submit</button>
+    </form>
+    </div>
+    <%- include('partials/footer') %>
+  </main>
+</body>
+</html>

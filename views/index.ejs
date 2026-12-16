@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link
+  rel="stylesheet"
+>
+</head>
+<body>
+<main>
+  <%# Henter inn header og footer via partials, og ligger opp utsende av siden, samt med en knapp som sender en til registrering %>
+<%- include('partials/header') %>
+  <div class="homeSection">
+    <img class="tennisImage" src="/Images/Tennisplayer.png" alt="">
+    <div class="infoText">
+      <div class="memberDirection">
+        <h2>Vil du bli medlem?</h2>
+      </div>
+      <ul class="pointText">
+        <li>Hovedpunkt 1 om hvorfor en børde bli klient hos Smashpunkt</li>
+        <br>
+        <li>Hovedpunkt 2 om hvorfor en børde bli klient hos Smashpunkt</li>
+        <br>
+        <li>Hovedpunkt 3 om hvorfor en børde bli klient hos Smashpunkt</li>
+        <br><br>
+      </ul>
+      <div class="registerButton">
+        <a class="registerButtonStyle" href="/registrering"><p>Register Deg</p></a>
+      </div>
+    </div>
+  </div>
+<%- include('partials/footer') %>
+</main>
+</body>
+</html>
+
+

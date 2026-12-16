@@ -1,0 +1,186 @@
+/* CSS for Smashpunkt websiden */
+body {
+    margin: 0
+}
+
+
+/* Header styling */
+.headerContainer {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 10px;
+    border-bottom: solid 3px black;
+    align-items: flex-end;
+    padding-top: 0;
+}
+
+.brandBox {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.headingLogo {
+    height: 100px;
+}
+
+.headingText {
+    margin-bottom: 0;
+}
+
+.headerLinks {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
+
+
+/* Styling for linker og knapper i header */
+.linkStyle {
+    color: black;
+    background: rgb(255, 255, 255);
+    text-decoration: none;
+    border: 3px solid black;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.linkStyle:hover {
+    color: rgb(182, 88, 0);
+    border: solid 3px rgb(182, 88, 0);
+    border-radius: 10%;
+}
+
+
+/* Footer styling */
+footer {
+    padding-top: 20px;
+    padding-bottom: 25px;
+    background-color: gray;
+}
+
+.footerText {
+    list-style: none;
+    margin: 0; 
+    font-weight: bold;
+    color: white;
+}
+
+
+/* Styling for hjemmesiden */
+.homeSection {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: solid 3px black;
+    padding: 40px 0px 40px 0;
+}
+
+.tennisImage {
+    width: 45%;
+    border: solid 8px rgb(209, 106, 9);
+    border-radius: 0.7%;
+}
+
+.infoText {
+    width: 35%;
+    line-height: 1.5;
+    background-color: rgb(209, 106, 9);;
+    padding: 10px;
+    border: solid 8px black;
+}
+
+.memberDirection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pointText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+/* Styling for registreringsknappen som er delt av både about og index */
+.registerButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.registerButtonStyle {
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    background: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 5px 25px 5px 25px;
+    font-weight: bold;
+    font-size: larger;
+    border: solid 3px black;
+}
+
+.registerButtonStyle:hover {
+    color: rgb(182, 88, 0);
+    border: solid 3px rgb(182, 88, 0);
+    border-radius: 10%;
+}
+
+
+/* Styling for om oss siden */
+.aboutSection {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: solid 3px black;
+    padding: 40px 0px 40px 0;
+}
+
+.coachImage {
+    width: 45%;
+    border: solid 8px rgb(209, 106, 9);
+    border-radius: 0.7%;
+}
+
+.infoParagraph {
+    width: 35%;
+    line-height: 1.5;
+    background-color: rgb(209, 106, 9);;
+    padding: 10px;
+    border: solid 8px black;
+}
+
+.infoDirection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Styling for registreringssiden */
+.registerSection {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.registerPage {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(209, 106, 9);;
+    padding: 10px 0px 30px 0px;
+    margin-left:auto;
+    margin-right:auto;
+    color: white;
+    font-weight: bold;
+}

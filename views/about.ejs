@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<main>
+    <%# Henter inn header og footer via partials, og ligger opp utsende av siden, samt med en knapp som sender en til registrering %>
+<%- include('partials/header') %>
+  <div class="aboutSection">
+    <img class="coachImage" src="/Images/Trenere.jpg" alt="">
+    <div class="infoParagraph">
+      <div class="infoDirection">
+        <h2>Hvorfor Velge oss?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, aliquid voluptas quia ipsam soluta eligendi repellat asperiores aliquam harum placeat vel iste, libero delectus deleniti quaerat maiores. Eaque, esse quos magnam repellendus eius quaerat iste sit, blanditiis doloremque quisquam nisi reiciendis voluptatem, nemo ratione temporibus praesentium dignissimos sed totam autem. Nesciunt dolorem laudantium eveniet ab illo. Consequuntur amet voluptatum, dignissimos perferendis aliquam id culpa voluptas enim vel odit? Quis, cupiditate debitis similique impedit ratione asperiores.</p>
+      </div>
+      <div class="registerButton">
+        <a class="registerButtonStyle" href="/registrering"><p>Register Deg</p></a>
+      </div>
+    </div>
+  </div>
+<%- include('partials/footer') %>
+</main>
+</body>
+</html>
+</body>
+</html>
