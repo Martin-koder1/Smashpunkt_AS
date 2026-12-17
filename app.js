@@ -32,6 +32,14 @@ app.get('/registrering', async (req, res) => {
   res.render('registrering', { title: 'Kontakt Oss' });
 });
 
+// Rute for å sende en GET-forespørsel til "/index" og hente antall klienter fra databasen via av å tele klient_id kolonnen i "klienter" tabellen.
+app.get("/clientcheck", async (req, res) => { 
+  const connection = await createConnection();
+  const [numberKlient] = await connection.execute(
+    "SELECT COUNT(klient_id) AS klientCount FROM klienter"
+  );
+  res.render("clientcheck", { klientCount: numberKlient[0].klientCount });
+}); 
 
 //Registrerings funksjon som tar inn data fra registrerings siden og sender det til databasen.
 app.post("/registrering", async (req, res) => {
