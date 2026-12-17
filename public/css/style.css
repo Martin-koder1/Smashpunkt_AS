@@ -3,10 +3,6 @@ body {
     margin: 0
 }
 
-main {
-    height: 100vh;
-}
-
 /* Header styling */
 .headerContainer {
     display: grid;
@@ -61,6 +57,8 @@ footer {
     padding-top: 20px;
     padding-bottom: 25px;
     background-color: gray;
+    border-top: solid 3px black;
+
 }
 
 .footerText {
@@ -76,7 +74,6 @@ footer {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    border-bottom: solid 3px black;
     padding: 40px 0px 40px 0;
 }
 
@@ -138,7 +135,6 @@ footer {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    border-bottom: solid 3px black;
     padding: 40px 0px 40px 0;
 }
 
@@ -186,4 +182,39 @@ footer {
     margin-right:auto;
     color: white;
     font-weight: bold;
+}
+
+
+/* Plasseringen av tekst på midten av siden */
+.clientCounter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 75vh;
+    width: 100%;
+    background-color: lightgray;
+}
+
+.clientContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* style boksen med klient informasjon */
+.countingBox {
+    background-color: rgb(209, 106, 9);
+    padding: 10px 20px 10px 20px;
+    border-radius: 10px;
+    font-size: larger;
+    margin-top: 20px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
 }

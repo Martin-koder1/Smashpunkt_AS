@@ -12,12 +12,13 @@
 <main>
     <%#Henter inn header og footer via partials, her lages det bokser som kan skrive inn i som kan sende informasjonen ved bruk av dataen som er definert etter name. %>
     <%- include('partials/header') %>
-    <div class="registerSection">
-      <div class="registerPage">
+    <div class="clientCounter">
+      <div class="clientContainer">
         <h1>Velkommen til klientoversikten</h1>
         <h2>Her ser du informasjon om hvor mange klienter som er registrert</h2>
         <a class="countingBox" href="/clientcheck"><p>Antall klienter: <%= klientCount %></p>
-        <div>
+        </a>
+        </div>
     </div>
     <%- include('partials/footer') %>
   </main>
